@@ -1,0 +1,33 @@
+/* Aftercast case study: scoped to the Builds section. */
+#builds .ac-case{margin-top:22px;border-top:1px solid var(--line);padding-top:25px}
+#builds .ac-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:25px}
+#builds .ac-meta{display:flex;flex-wrap:wrap;align-items:center;gap:9px;color:var(--red);font-size:11px;letter-spacing:.14em;margin:0 0 5px;text-transform:uppercase}
+#builds .ac-meta i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#a84231}
+#builds .ac-title{font-family:Georgia,'Times New Roman',serif;font-size:clamp(52px,7vw,95px);letter-spacing:-.068em;font-weight:400;font-style:italic;line-height:.97;margin:0 0 12px;color:#322922}
+#builds .ac-tagline{font:500 clamp(18px,2vw,26px)/1.55 var(--serif);margin:0;color:var(--ink)}
+#builds .ac-action{display:inline-flex;align-items:center;justify-content:center;gap:24px;white-space:nowrap;background:#9b3b2b;color:#fff7ed;border:1px solid #9b3b2b;border-radius:2px;padding:12px 21px;font-size:14px;min-height:48px;transition:background .2s}
+#builds .ac-action:hover{background:#783021}#builds .ac-action:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+#builds .ac-visuals{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:stretch}
+#builds .ac-visuals figure{margin:0;min-width:0;display:flex;flex-direction:column}
+#builds .ac-visual{border:1px solid #cec6ba;background:#e5ddd0;padding:8px;min-width:0;flex:1;display:flex;flex-direction:column;justify-content:center}
+#builds .ac-browser{background:#f7f2e9;border:1px solid #cbc0ad;border-radius:4px;overflow:hidden;box-shadow:0 2px 9px #33291b10}
+#builds .ac-browser-bar{display:flex;align-items:center;gap:3px;height:26px;background:#fdfaf4;border-bottom:1px solid #e3d9c9;padding:0 9px}
+#builds .ac-browser-bar i{width:6px;height:6px;border-radius:50%;background:#c6baa9}
+#builds .ac-browser-bar span{font-size:10px;letter-spacing:.025em;color:var(--muted);margin-left:7px}
+#builds .ac-visual img{display:block;width:100%;height:auto;object-fit:contain}
+#builds .ac-export{background:#dfd7ca;align-items:center}
+#builds .ac-export img{max-height:100%;width:100%;height:auto;object-fit:contain;box-shadow:0 2px 9px #33291b15}
+#builds .ac-visuals figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:9px;font-size:12px;line-height:1.65;color:var(--muted)}
+#builds .ac-visuals figcaption b{font:500 14px/1.5 var(--serif);color:var(--ink)}
+#builds .ac-details{display:grid;grid-template-columns:1fr 1.3fr;gap:42px;margin:28px 0 0;padding:20px 0;border-top:1px solid var(--line)}
+#builds .ac-details h4{font:500 18px/1.5 var(--serif);margin:0 0 8px}
+#builds .ac-details p{font:13px/1.9 var(--sans);color:var(--muted);margin:0}
+#builds .ac-flow{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:10px 0 0;color:var(--ink);font-size:12px}
+#builds .ac-flow span{color:var(--red)}#builds .ac-note{margin-top:8px;font-size:11px;color:var(--muted)}
+#builds .ac-legacy{border-top:1px solid var(--line);padding-top:7px}
+#builds .ac-legacy summary{cursor:pointer;color:var(--muted);font-size:12px;padding:8px 0;min-height:44px}
+#builds .ac-legacy .build-card{margin:12px 0 8px}
+#builds .ac-legacy h3{font-size:20px}
+@media(max-width:760px){#builds .ac-heading{display:block;margin-bottom:19px}#builds .ac-title{font-size:65px}#builds .ac-action{margin-top:16px;width:100%;justify-content:space-between}#builds .ac-visuals{grid-template-columns:1fr;gap:20px}#builds .ac-export{padding:12px}#builds .ac-export img{max-width:245px}#builds .ac-details{grid-template-columns:1fr;gap:20px;margin-top:20px;padding:17px 0}#builds .ac-visuals figcaption{font-size:11px}#builds .ac-case{margin-top:15px;padding-top:18px}}
+#builds .ac-cta{text-align:right;flex-shrink:0}#builds .ac-cta p{font-size:10px;color:var(--muted);margin:4px 0 0}#builds .ac-zoom{display:block;cursor:zoom-in;width:100%}#builds .ac-export .ac-zoom{display:flex;justify-content:center}@media(max-width:760px){#builds .ac-cta{text-align:left}}
+#builds .ac-visuals figure:last-child{align-self:start}#builds .ac-export{flex:0}

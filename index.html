@@ -5,7 +5,7 @@
   <meta name="description" content="成思羽 Sylvie 的个人网站。商业、AI、内容创作，以及工作与生活中的实践。">
   <meta name="theme-color" content="#f6f3ec"><title>成思羽 Sylvie 的个人网站</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=d253d537e57d"><link rel="stylesheet" href="styles-v2.css?v=76513c8b6586">
-  <script src="content.js" defer></script><script src="app.js" defer></script>
+  <link rel="stylesheet" href="aftercast-portfolio.css"><script src="content.js" defer></script><script src="app.js" defer></script>
 <link rel="canonical" href="https://siyur-create.github.io/">
   <meta property="og:type" content="website"><meta property="og:locale" content="zh_CN"><meta property="og:site_name" content="成思羽 Sylvie 的个人网站">
   <meta property="og:title" content="成思羽 Sylvie｜内容策划、访谈与创作"><meta property="og:description" content="商业、AI、内容创作，以及工作与生活中的实践。"><meta property="og:url" content="https://siyur-create.github.io/">
@@ -68,7 +68,24 @@
   <section class="section wrap builds-section" id="builds" aria-labelledby="builds-title">
     <div class="section-heading"><p class="eyebrow">04 / BUILT WITH AI</p><span>从需求到作品</span></div>
     <h2 id="builds-title">我的 Builds</h2>
-    <article class="build-card"><div class="build-visual"><img src="assets/transcribe-app-v14.png" alt="视频逐字稿新版 Mac 界面，支持完整逐字稿与精简版同步输出" loading="lazy"></div><div class="build-copy"><h3>视频转逐字稿的小工具</h3><p>内容爆炸的时代，来不及看每一条视频。<br>做内容时，经常需要回看长视频、整理采访和资料。我想省下反复拖动进度条的时间，便用 AI 辅助做了这个工具：把 YouTube、B站、小红书的视频链接或本地音视频，转成逐字稿。</p><p class="build-local">装在电脑上，语音识别和精简解读都在本地运行，不调用付费云端 API。下载视频和首次准备模型需要联网；模型就绪后，本地文件可以离线处理。</p><div class="build-downloads"><a class="text-link build-download" href="https://github.com/Siyur-create/Siyur-create.github.io/releases/download/transcript-downloads/video-transcript-mac-v1.1.0.zip" download>下载 Mac 版 ↓</a><a class="text-link build-download" href="https://github.com/Siyur-create/Siyur-create.github.io/releases/download/transcript-downloads/video-transcript-windows-v1.1.1-full-preview.zip" download>下载 Windows 版 ↓</a></div><details class="build-details"><summary>安装与使用说明</summary><p>Mac 适用于 Apple 芯片、macOS 14 及以上系统，首次安装需联网，解压后双击「安装到这台Mac」。Windows 适用于 Intel、AMD 64 位电脑，安装包已包含 Python、依赖和语音模型：完整解压后双击 install-and-run，基础安装和本地转录无需再下载组件。AI 精简解读首次需另外安装本地运行器并准备约 2.5 GB 模型；也可以直接用无需大模型的「要点摘读」。平台视频下载需联网，也取决于平台权限及你自己的登录状态。</p></details></div></article>
+    <article class="ac-case" aria-labelledby="aftercast-case-title">
+  <div class="ac-heading">
+    <div><p class="ac-meta"><i aria-hidden="true"></i> LIVE WEB PRODUCT <span> / </span> BUILT WITH AI</p>
+    <h3 class="ac-title" id="aftercast-case-title">Aftercast</h3>
+    <p class="ac-tagline">看完一期长节目，并把你听到的高质量对话分享出去。</p></div>
+    <div class="ac-cta"><a class="ac-action" href="https://aftercast-start.onrender.com/" target="_blank" rel="noopener noreferrer">体验在线版 <span aria-hidden="true">↗</span></a><p>示例无需配置 API 即可体验</p></div>
+  </div>
+  <div class="ac-visuals">
+    <figure><div class="ac-visual"><div class="ac-browser"><div class="ac-browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>Aftercast · 原声与逐字稿</span></div><a class="ac-zoom" href="assets/aftercast-workspace.png" target="_blank" rel="noopener" aria-label="查看完整大图"><img src="assets/aftercast-workspace.png" alt="Aftercast 实际工作台：左侧视频、双语字幕与摘抄，右侧中英文逐字稿" width="1440" height="960" loading="lazy"></a></div></div><figcaption><b>01 / 边看边摘</b><span>真实产品工作台</span></figcaption></figure>
+    <figure><div class="ac-visual ac-export"><a class="ac-zoom" href="assets/aftercast-quote-compact.png" target="_blank" rel="noopener" aria-label="查看完整大图"><img src="assets/aftercast-quote-compact.png" alt="Aftercast 实际导出的马斯克中英双语金句拼图，附节目来源与时间戳" width="900" height="866" loading="lazy"></a></div><figcaption><b>02 / 金句分享图</b><span>PNG 导出示例</span></figcaption></figure>
+  </div>
+  <div class="ac-details">
+    <div><h4>为什么做</h4><p>看长访谈时，我经常想保存某几句原话。以前要反复拖动进度条、截图、拼图；我想把这些动作放在同一个工具里。</p></div>
+    <div><h4>从本地工具到在线产品</h4><p>以最初的本地转录工具为起点，我用 AI 辅助完成了从需求定义、产品设计到开发与部署的迭代。现在无需安装即可体验，支持 B 站、YouTube、小宇宙及本地音视频；在逐字稿里回看原片、双语阅读、摘录并制作分享图。</p><div class="ac-flow">导入节目 <span>→</span> 回看原话 <span>→</span> 选句 <span>→</span> 一键出图</div><p class="ac-note">浏览器免费转写；部分 AI 解读和平台字幕功能需自带 API 配置。</p></div>
+  </div>
+  <p class="ac-note">示例画面：NASA Demo-2 发射后记者会（节选），录像 NASA · 2020 年 5 月 30 日；节选、截图与中译：Aftercast。</p>
+</article>
+  <details class="ac-legacy"><summary>早期版本 · 本地转录工具与安装包</summary><article class="build-card"><div class="build-visual"><img src="assets/transcribe-app-v14.png" alt="视频逐字稿新版 Mac 界面，支持完整逐字稿与精简版同步输出" loading="lazy"></div><div class="build-copy"><h3>视频转逐字稿的小工具</h3><p>内容爆炸的时代，来不及看每一条视频。<br>做内容时，经常需要回看长视频、整理采访和资料。我想省下反复拖动进度条的时间，便用 AI 辅助做了这个工具：把 YouTube、B站、小红书的视频链接或本地音视频，转成逐字稿。</p><p class="build-local">装在电脑上，语音识别和精简解读都在本地运行，不调用付费云端 API。下载视频和首次准备模型需要联网；模型就绪后，本地文件可以离线处理。</p><div class="build-downloads"><a class="text-link build-download" href="https://github.com/Siyur-create/Siyur-create.github.io/releases/download/transcript-downloads/video-transcript-mac-v1.1.0.zip" download>下载 Mac 版 ↓</a><a class="text-link build-download" href="https://github.com/Siyur-create/Siyur-create.github.io/releases/download/transcript-downloads/video-transcript-windows-v1.1.1-full-preview.zip" download>下载 Windows 版 ↓</a></div><details class="build-details"><summary>安装与使用说明</summary><p>Mac 适用于 Apple 芯片、macOS 14 及以上系统，首次安装需联网，解压后双击「安装到这台Mac」。Windows 适用于 Intel、AMD 64 位电脑，安装包已包含 Python、依赖和语音模型：完整解压后双击 install-and-run，基础安装和本地转录无需再下载组件。AI 精简解读首次需另外安装本地运行器并准备约 2.5 GB 模型；也可以直接用无需大模型的「要点摘读」。平台视频下载需联网，也取决于平台权限及你自己的登录状态。</p></details></div></article></details>
   </section>
 
   <section class="section wrap journey-section" id="experience" aria-labelledby="experience-title">
